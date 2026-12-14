@@ -1,6 +1,8 @@
 # Verity Shield Group
 
-Verity Shield Group brings legal services and cybersecurity expertise together. "Verity" reflects truth and integrity; "Shield" represents protection. This repository contains a responsive, single-page company website in `index.html`, with no build step or runtime dependencies.
+Verity Shield Group helps individuals, small businesses, and U.S. legal teams with digital safety, legal research support, and digital marketing. "Verity" reflects truth and integrity; "Shield" represents protection. The responsive, single-page website is in `index.html` and has no build step or runtime dependencies.
+
+The U.S. legal research service is presented as research assistance for legal teams, not legal advice or representation. The security and marketing descriptions are scoped to practical, agreed deliverables rather than guaranteed outcomes.
 
 ## Preview and publish
 
@@ -8,8 +10,8 @@ Open `index.html` in a browser to preview the site. To publish with GitHub Pages
 
 ## Before launch
 
-- Confirm that the listed legal and cybersecurity services accurately reflect the company's scope and jurisdictions.
+- Confirm every advertised service matches the team's skills and capacity. Keep U.S. legal research within applicable rules; do not imply legal advice or representation unless properly authorized.
 - Confirm the company name is available and appropriate for registration and trademark use in the markets served.
-- Replace `contact@bmusiglobal.com` in `index.html` with a verified business email; the current address is only a placeholder.
+- Replace `your-email@example.com` in `index.html` with a verified business email before publishing; the current address is only a placeholder.
 - Add any approved company address, professional credentials, privacy notice, terms, and regulatory disclosures required for the markets served.
-- The Google Fonts stylesheet is optional; the page falls back to system fonts if it cannot load.
+- The page uses system fonts and has no external runtime dependencies.
